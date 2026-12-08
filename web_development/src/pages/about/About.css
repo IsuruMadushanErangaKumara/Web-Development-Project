@@ -1,0 +1,222 @@
+*{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+}
+
+
+section{
+      padding:80px 8%;
+}
+
+h1,h2,h3{
+      font-family:'Playfair Display', serif;
+      font-weight:700;
+      
+}
+
+
+
+.about-page {
+  background: #A0522D;
+  min-height: 100vh;
+  color: #eaeaea;
+}
+
+a {
+    text-decoration: none;
+    color: #555;
+    transition: color 0.3s;
+}
+    
+a:hover {
+    color: #A0522D; /* A warm, sophisticated color */
+}
+
+
+/* ABOUT SECTION */
+.about-section{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:60px;
+      align-items:center;
+    }
+
+.about-img img{
+      width:100%;
+      border-radius:20px;
+      box-shadow:0 20px 40px rgba(0,0,0,0.6);
+    }
+
+.about-content h2{
+      font-size:3.5rem;
+      margin-bottom:20px;
+      color:#cfcfcf;
+      font-family:'Playfair Display', serif;
+    }
+
+.about-content p{
+      color:#cfcfcf;
+      margin-bottom:20px;
+      font-size:17px;
+    }
+
+
+  /* VISION */
+
+
+.vision-section{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:60px;
+      align-items:center;
+    }
+
+.vision-img img{
+      width:100%;
+      border-radius:20px;
+      box-shadow:0 20px 40px rgba(0,0,0,0.6);
+    }
+
+
+.vision-content h2{
+      font-size:3.5rem;
+      margin-bottom:20px;
+      color:#cfcfcf;
+      font-family:'Playfair Display', serif;
+    }
+
+.vision-content p{
+      color:#cfcfcf;
+      margin-bottom:20px;
+      font-size:17px;
+    }
+
+
+
+/* TEAM */
+    .team-title{
+      text-align:center;
+      margin-bottom:60px;
+    }
+
+    .team-title h2{
+      font-size:2.8rem;
+      color:#cfcfcf;
+      font-family:'Playfair Display', serif;
+    }
+
+    .team{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:30px;
+    }
+
+    .team-card{
+      background:white;
+      border-radius:20px;
+      padding:30px;
+      text-align:center;
+      place-items: center;
+      transition:0.4s ease;
+      box-shadow:0 15px 30px rgba(0,0,0,0.4);
+    }
+
+    .team-card:hover{
+      transform:translateY(-12px);
+    }
+
+    .team-card img{
+      width:110px;
+      height:110px;
+      border-radius:50%;
+      object-fit:cover;
+      margin-bottom:15px;
+      border:3px solid #9b8b5a;
+
+    }
+
+    .team-card h3{
+      font-size:1.3rem;
+      margin-bottom:5px;
+      color: black;
+      font-weight: bold;
+      font-family:'Playfair Display', serif;
+      
+    }
+
+    .team-card span{
+      font-size:0.9rem;
+      color:#a8552e;
+      display:block;
+      margin-bottom:10px;
+      font-weight: bold;
+    }
+
+    .team-card p{
+      font-size:0.9rem;
+      color:rgb(75, 72, 72);
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    /* ANIMATION */
+    
+    /* IMAGE HOVER EFFECT */
+    .about-img img,
+    .vision-img img{
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .about-img img:hover,
+    .vision-img img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.7);
+    }
+
+
+
+
+    /* RESPONSIVE */
+        @media(max-width:900px){
+        .about-section{
+            grid-template-columns:1fr;
+        }
+        .vision-section{
+            grid-template-columns:1fr;
+
+        }
+    }
+
+
+
+    /**/
+
+

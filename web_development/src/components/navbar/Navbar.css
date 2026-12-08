@@ -1,0 +1,332 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #fff;
+}
+
+
+
+
+a {
+    text-decoration: none;
+    color: #555;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #A0522D; 
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1px 1%;
+    background-color: #201f1f;
+    border-bottom: 0px solid #f4f2f2;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+.image-container {
+    padding: 8px;
+    background-color: var(--color-secondary); /* A subtle border/frame color */
+    margin:auto; 
+    max-width: 1000px; 
+    margin-left: 5px;
+}
+
+
+
+
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav li {
+    margin: 0 17px;
+    
+}
+
+.main-nav a {
+    text-transform: uppercase;
+    font-size: 0.9em;
+    font-weight: 900;
+    color: #f6f6f6;
+}
+
+.main-nav a:hover {
+    color: rgb(247, 4, 4);
+}
+
+
+.user-icon-image {
+    /* Set the specific size for the icon */
+    width: 60px; 
+    height: 40px;
+    display: block; 
+    transition: transform 0.2s;
+}
+
+
+.user-login-link {
+    display: block; 
+    
+    text-decoration: none; 
+
+    padding: 1px; 
+    
+    display: flex;
+    align-items: center;
+}
+
+/* Container for the Icon Link */
+.user-login-link {
+    display: flex; 
+    text-decoration: none;
+    margin: 0 0 0 10px; 
+    cursor: pointer; 
+}
+
+
+
+/* Optional: Add a hover effect for user feedback */
+.user-login-link:hover .user-icon-image {
+    transform: scale(1.1); /* Makes the icon grow slightly on hover */
+}
+
+
+
+
+.menu-toggle {
+    display: none; /* Hide on desktop */
+    font-size: 1.5em;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-size: 2.2em;
+    margin: 0 20px 0 0;
+}
+
+
+/* --- Standard Image Responsiveness --- */
+.responsive-image {
+    max-width: 20%; 
+    height: auto; 
+    display: block; 
+}
+
+
+/* --- Sidebar Container Styling (Based on image_726e3a.png) --- */
+.menu_sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    z-index: 9999; /* Higher z-index to be on top of everything */
+    
+    background-color: #201f1f; /* Matched to your header background */
+    box-shadow: -10px 0 10px rgba(0, 0, 0, 0.4); 
+    
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    
+    /* Hiding & Animation Setup (Crucial for smooth sliding) */
+    transform: translateX(100%); /* Pushes it off-screen to the right */
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Active State: Toggled by JavaScript to make the sidebar visible */
+.menu_sidebar.active {
+    transform: translateX(0);
+}
+
+/* --- Sidebar Content Styling (Based on image_7210d9.png) --- */
+.sidebar-list {
+    list-style: none;
+    padding: 20px 0;
+    width: 100%;
+}
+
+.sidebar-list li {
+    width: 100%;
+    padding: 10px 20px; 
+}
+
+.sidebar-list li a { 
+    width: 100%;
+    display: block; 
+    text-decoration: none;
+    color: #f6f6f6; /* Matched to your nav link color */
+    font-size: 1.1em;
+    font-weight: 500;
+}
+
+.sidebar-list a:hover {
+    color: rgb(247, 4, 4);
+}
+
+
+/* Button Styling */
+.close-button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 2em;
+    color: white;
+    padding: 10px 20px;
+    align-self: flex-end; /* Moves the close button to the top right */
+}
+
+
+
+
+
+/* --- Basic Responsiveness (Mobile Menu Placeholder) --- */
+@media (max-width: 800px) {
+    .main-nav {
+        display: none; /* Hide navigation on small screens */
+    }
+    .menu-toggle {
+        display: block;
+    }
+
+    header {
+        padding: 5px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 3em;
+    }
+    .hero-content p {
+        font-size: 1.2em;
+    }
+    .service-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .service-cards .card {
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+    .footer-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+
+@media (min-width: 801px) {
+    /* 3. Ensure the desktop navigation is visible on large screens */
+    .main-nav {
+        display: flex; /* Or display: block, depending on your layout needs */
+    }
+    /* 4. Hide the mobile menu button on large screens */
+    .menu-toggle {
+        display: none;
+    }
+    /* 5. Ensure the sidebar is never visible on large screens by default */
+    .menu_sidebar {
+        display: none; 
+    }
+}
+
+/*bookopointment button*/
+
+.book-now-btn {
+    background-color: #A0522D; /* Sienna */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-left: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+
+}
+
+.book-now-btn:hover {
+    background-color: #e1501b; 
+    transform: scale(1.1);
+}
+
+/* --- Navbar.css Dropdown Updates (Dark Theme) --- */
+
+/* 1. Container for the icon (No change here) */
+.user-dropdown-container {
+    position: relative;
+    cursor: pointer;
+    margin-left: 15px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+/* 2. The Dropdown Box (Dark Theme) */
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    /* Change to dark theme background */
+    background-color: #201f1f; 
+    min-width: 160px;
+    /* Darker shadow for better contrast */
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5); 
+    border-radius: 5px;
+    z-index: 1000;
+    padding: 5px 0;
+    /* Dark border to blend in */
+    border: 1px solid #333; 
+}
+
+/* 3. Links inside the dropdown (Light Text) */
+.dropdown-item {
+    display: block;
+    padding: 12px 16px;
+    text-decoration: none;
+    /* Change text to light color */
+    color: #f6f6f6; 
+    font-size: 14px;
+    transition: 0.2s;
+    text-align: left;
+    background: none;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* Hover effect (Slightly lighter dark bg + Accent text) */
+.dropdown-item:hover {
+    background-color: #333; /* Slightly lighter grey indicating hover */
+    color: #A0522D; /* Your Sienna Accent Color */
+}
+
+/* 4. Logout Button Specifics */
+.logout-btn {
+    /* Dark divider line */
+    border-top: 1px solid #333; 
+    /* Lighter red to pop against dark bg */
+    color: #ff6b6b; 
+}
+
+.logout-btn:hover {
+    /* Subtle dark reddish background on hover */
+    background-color: #2a1a1a; 
+    color: #ff4d4d;
+}

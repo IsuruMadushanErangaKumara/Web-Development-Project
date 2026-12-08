@@ -1,0 +1,153 @@
+/* style.css - Add this to the end */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: white;
+    /*background: linear-gradient(to right, #574747, #9a9a9b);*/
+    color: #333;
+    background-image: url("loginbg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.auth-form-box {
+    background: white;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.auth-form-box h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+}
+
+.auth-form-box input{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    background: #eee;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* ---Gender Radio Button Group--- */
+
+.form-group {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    text-align: left; 
+}
+
+
+.radio-group {
+    display: flex; 
+    gap: 25px; 
+    align-items: center;
+}
+
+.radio-group input[type="radio"] {
+    display: none; 
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 16px;
+    color: #333; 
+    position: relative;
+    padding-left: 25px; 
+}
+
+.radio-group label::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 16px;
+    height: 16px;
+    border: 2px solid #7494ec; 
+    border-radius: 50%;
+    background: #fff;
+    transition: all 0.2s;
+}
+
+.radio-group input[type="radio"]:checked + label::before {
+    background: #7494ec; 
+    border-color: #7494ec;
+}
+
+.radio-group input[type="radio"]:checked + label::after {
+    content: '';
+    position: absolute;
+    left: 4px; 
+    top: 50%;
+    transform: translateY(-50%);
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #fff; 
+}
+
+.submit-btn {
+    
+
+    width: 100%;
+    padding: 12px;
+    background: #7494ec; 
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #fff; 
+    font-weight: 500;
+    margin-bottom: 20px;
+    transition: 0.5s;
+
+}
+
+.submit-btn:hover {
+    background: #6884d3; 
+}
+
+
+
+
+
+p {
+    font-size: 14.5px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+p a {
+    color: #7494ec; /* Blue link color */
+    text-decoration: none; /* Removes underline by default */
+}
+
+p a:hover {
+    text-decoration: underline; /* Adds underline on hover */
+    color: #A0522D;
+}
+
+
+label {
+    color: #464646;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    font-weight: 900;
+}
+

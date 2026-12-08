@@ -1,0 +1,54 @@
+footer {
+    background-color: #1a1a1a;
+    color: #ddd;
+    padding: 50px 5%;
+    font-size: 0.9em;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #333;
+}
+
+.footer-content h4 {
+    color: white;
+    margin-bottom: 15px;
+    font-family: 'Roboto', sans-serif;
+    text-transform: uppercase;
+    
+}
+
+.footer-content p, .footer-content ul {
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links a {
+    color: #ddd;
+    display: block;
+    padding: 3px 0;
+}
+
+.copyright {
+    text-align: center;
+    padding-top: 20px;
+    color: #888;
+}
+
+@media (max-width: 800px) {
+    .footer-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+

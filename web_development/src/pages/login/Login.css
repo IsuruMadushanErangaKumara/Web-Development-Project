@@ -1,0 +1,86 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #e3baab;
+    color: #333;
+    background-image: url("loginbg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.form-box {
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+input {
+    width: 100%;
+    padding: 12px;
+    background: #eee;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 20px;
+
+}
+
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #7494ec; /* Blue button color */
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #fff; /* White text color */
+    font-weight: 500;
+    margin-bottom: 20px;
+    transition: 0.5s;
+}
+
+.submit-btn:hover {
+    background: #6884d3; /* Slightly darker blue on hover */
+}
+
+
+p {
+    font-size: 14.5px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+p a {
+    color: #7494ec; /* Blue link color */
+    text-decoration: none; /* Removes underline by default */
+}
+
+p a:hover {
+    text-decoration: underline; /* Adds underline on hover */
+    color: #A0522D;
+}
+
+
+label {
+    color: #464646;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    font-weight: 900;
+}
+
+
+

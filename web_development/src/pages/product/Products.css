@@ -1,0 +1,246 @@
+/* --- Base Styles --- */
+.product-page {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fcfcfc;
+}
+
+/* --- Top Bar --- */
+.product-tools-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 40px;
+    margin-top: 20px;
+    width: 100%; /* Ensure bar takes full width */
+}
+
+/* UPDATED: Wider Search Bar Logic */
+.search-container {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+}
+
+/* We target the INPUT specifically to force width */
+.search-container input {
+    width: 800px !important; /* Force width */
+    max-width: 100%; /* Responsive safety */
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: 1px solid #007bff;
+    outline: none;
+    font-size: 16px;
+    background-color: #f8f9fa;
+    transition: box-shadow 0.3s ease;
+}
+
+.search-container input:focus {
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.25);
+}
+
+.cart-icon-wrapper {
+    position: relative;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0; /* Prevents icon from squishing */
+}
+
+.cart-icon-wrapper img {
+    width: 100%;
+    height: auto;
+}
+
+.cart-count-bubble {
+    position: absolute;
+    top: -5px;
+    right: -8px;
+    background-color: red;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* --- Category Sections --- */
+.category-section {
+    margin-bottom: 50px; /* Space between categories */
+    position: relative;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 20px;
+    padding-left: 10px;
+    text-transform: capitalize;
+    border-left: 5px solid #A0522D; /* Accent mark */
+    line-height: 1;
+}
+
+/* ----------------------------------------------------
+   HORIZONTAL SCROLL LAYOUT 
+   ----------------------------------------------------
+*/
+.products-row {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto; /* Enables Horizontal Scrolling */
+    padding: 10px 5px 25px 5px; /* Bottom padding for scrollbar space & shadow */
+    scroll-behavior: smooth;
+    
+    /* Hide Scrollbar for cleaner look (optional) */
+    scrollbar-width: thin; 
+    scrollbar-color: #d1d1d1 transparent;
+}
+
+/* Webkit scrollbar styling (Chrome/Safari) */
+.products-row::-webkit-scrollbar {
+    height: 8px;
+}
+.products-row::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+.products-row::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 10px;
+}
+.products-row::-webkit-scrollbar-thumb:hover {
+    background: #A0522D;
+}
+
+/* --- Product Card --- */
+.product-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    
+    /* CRITICAL: Prevents squishing */
+    min-width: 240px; 
+    max-width: 240px;
+    
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.image-wrapper {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.image-wrapper img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.product-info {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-cat-label {
+    font-size: 11px;
+    color: #888;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.product-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin: 5px 0;
+    min-height: 40px; /* Aligns buttons evenly */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-name {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+.buy-btn {
+    background-color: #e60000;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    text-transform: uppercase;
+    transition: background 0.3s;
+    margin-top: auto;
+}
+
+.buy-btn:hover {
+    background-color: #cc0000;
+}
+
+/* --- Section Divider --- */
+.section-divider {
+    border: 0;
+    height: 1px;
+    background: #e0e0e0;
+    margin: 10px auto;
+    width: 100%;
+}
+
+.no-results {
+    text-align: center;
+    padding: 50px;
+    color: #666;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 800px) {
+    .search-container input {
+        width: 100% !important; /* Full width on mobile */
+    }
+    
+    .product-tools-bar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* On mobile, standard horizontal scroll is very intuitive */
+    .product-card {
+        min-width: 200px;
+        max-width: 200px;
+    }
+}

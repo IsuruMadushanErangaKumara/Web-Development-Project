@@ -1,0 +1,145 @@
+/* --- Main Container --- */
+.orders-container {
+    padding: 50px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 80vh;
+    font-family: 'Roboto', sans-serif;
+}
+
+.orders-container h1 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 30px;
+    border-left: 5px solid #A0522D; /* Matching your Accent Color */
+    padding-left: 15px;
+}
+
+/* --- Orders Table Styles --- */
+.orders-list {
+    overflow-x: auto; /* Ensures table scrolls on small screens */
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    min-width: 800px; /* Forces table to keep shape on mobile (scrolling enabled) */
+}
+
+.orders-table th, .orders-table td {
+    padding: 18px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    font-size: 15px;
+}
+
+/* Header Styles */
+.orders-table th {
+    background-color: #201f1f; /* Your Primary Dark Color */
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+/* Row Hover Effect */
+.orders-table tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* --- Specific Column Tweaks --- */
+.orders-table td {
+    vertical-align: middle;
+    color: #555;
+}
+
+/* Items Column - prevents it from getting too wide */
+.orders-table td:nth-child(3) {
+    max-width: 300px;
+    line-height: 1.5;
+}
+
+/* Total Price Column */
+.orders-table td:last-child {
+    font-weight: bold;
+    color: #333;
+}
+
+/* --- Status Badges --- */
+.status-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.8em;
+    font-weight: 700;
+    text-transform: capitalize;
+    display: inline-block;
+    letter-spacing: 0.5px;
+}
+
+/* Green for Paid/Delivered */
+.status-badge.delivered, 
+.status-badge.paid,
+.status-badge.Confirmed {
+    background-color: #e6f4ea;
+    color: #1e7e34;
+    border: 1px solid #c3e6cb;
+}
+
+/* Orange/Yellow for Pending/Processing */
+.status-badge.processing,
+.status-badge.pending,
+.status-badge.Pending {
+    background-color: #fff8e1;
+    color: #b7791f;
+    border: 1px solid #ffeeba;
+}
+
+/* Red for Cancelled/Failed */
+.status-badge.cancelled,
+.status-badge.failed {
+    background-color: #ffe6e6;
+    color: #dc3545;
+    border: 1px solid #f5c6cb;
+}
+
+/* --- Empty State --- */
+.no-orders-message {
+    text-align: center;
+    padding: 60px;
+    background: white;
+    border-radius: 8px;
+    color: #777;
+    font-size: 18px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 768px) {
+    .orders-container {
+        padding: 30px 15px;
+    }
+    
+    .orders-container h1 {
+        font-size: 24px;
+    }
+
+    /* On mobile, the container becomes scrollable */
+    .orders-list {
+        width: 100%;
+        overflow-x: scroll;
+        -webkit-overflow-scrolling: touch; /* Smooth scroll on iOS */
+    }
+
+    /* Custom Scrollbar for the table */
+    .orders-list::-webkit-scrollbar {
+        height: 6px;
+    }
+    .orders-list::-webkit-scrollbar-thumb {
+        background: #ccc;
+        border-radius: 4px;
+    }
+}

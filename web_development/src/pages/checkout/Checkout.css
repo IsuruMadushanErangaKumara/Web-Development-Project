@@ -1,0 +1,105 @@
+.checkout-container {
+  padding: 50px 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.checkout-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+/* Form Styles */
+.checkout-form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-group {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Right Side Box */
+.order-summary-box {
+  background: #f9f9f9;
+  padding: 30px;
+  border-radius: 8px;
+  height: fit-content;
+  border: 1px solid #eee;
+}
+
+.highlight {
+  color: #A0522D;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.payment-methods {
+  margin: 20px 0;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  background: white;
+  transition: 0.3s;
+}
+
+.payment-option.selected {
+  border-color: #A0522D;
+  background-color: #fff5f0;
+}
+
+.payment-option input {
+  margin-right: 10px;
+  accent-color: #A0522D;
+}
+
+.place-order-btn {
+  width: 100%;
+  padding: 15px;
+  background-color: #A0522D;
+  color: white;
+  border: none;
+  font-size: 1.1em;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.place-order-btn:hover {
+  background-color: #8b4522;
+}
+
+@media (max-width: 768px) {
+  .checkout-grid {
+    grid-template-columns: 1fr;
+  }
+}

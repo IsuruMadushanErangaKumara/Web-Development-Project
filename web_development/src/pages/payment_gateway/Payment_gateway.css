@@ -1,0 +1,78 @@
+/* Centering the payment card in the middle of the screen */
+.payment-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    background-color: #f4f6f8;
+}
+
+/* The white card styling */
+.payment-box {
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+.payment-box h2 {
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Summary details area */
+.payment-summary {
+    text-align: left;
+    margin-bottom: 30px;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+
+.payment-summary p {
+    margin-bottom: 12px;
+    font-size: 16px;
+    color: #555;
+}
+
+.total-price {
+    font-weight: bold;
+    color: #2e7d32; /* Green for money */
+    font-size: 18px;
+}
+
+/* --- THE BUTTON STYLES --- */
+.payhere-btn {
+    background-color: #0056b3; /* PayHere Blue */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0, 86, 179, 0.2);
+}
+
+.payhere-btn:hover {
+    background-color: #004494;
+    transform: translateY(-2px);
+}
+
+.payhere-btn:active {
+    transform: translateY(0);
+}
+
+.payhere-btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+    box-shadow: none;
+}

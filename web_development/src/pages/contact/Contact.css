@@ -1,0 +1,401 @@
+/* =========================================
+   1. GLOBAL & RESET STYLES
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-primary: #201f1f;
+    --color-accent: #A0522D; /* Sienna */
+    --color-button: #7494ec; /* Blue from Login button */
+    --color-background: #f8f8f8;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: #555;
+    transition: color 0.3s;
+}
+
+/* =========================================
+   2. HEADER & NAVIGATION
+   ========================================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1px 1%;
+    background-color: #201f1f;
+    border-bottom: 0px solid #f4f2f2;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.image-container {
+    padding: 8px;
+    background-color: var(--color-secondary);
+    margin: auto; 
+    max-width: 1000px; 
+    margin-left: 5px;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav li {
+    margin: 0 17px;
+}
+
+.main-nav a {
+    text-transform: uppercase;
+    font-size: 0.9em;
+    font-weight: 900;
+    color: #f6f6f6;
+}
+
+.main-nav a:hover {
+    color: rgb(247, 4, 4);
+}
+
+.user-icon-image {
+    width: 60px; 
+    height: 40px;
+    display: block; 
+    transition: transform 0.2s;
+}
+
+.user-login-link {
+    display: flex; 
+    text-decoration: none;
+    margin: 0 0 0 10px; 
+    cursor: pointer; 
+    align-items: center;
+    padding: 1px;
+}
+
+.user-login-link:hover .user-icon-image {
+    transform: scale(1.1);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-size: 2.2em;
+    margin: 0 20px 0 0;
+}
+
+/* =========================================
+   3. SIDEBAR & RESPONSIVENESS
+   ========================================= */
+.responsive-image {
+    max-width: 20%; 
+    height: auto; 
+    display: block; 
+}
+
+.menu_sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    z-index: 9999;
+    background-color: #201f1f;
+    box-shadow: -10px 0 10px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+}
+
+.menu_sidebar.active {
+    transform: translateX(0);
+}
+
+.sidebar-list {
+    list-style: none;
+    padding: 20px 0;
+    width: 100%;
+}
+
+.sidebar-list li {
+    width: 100%;
+    padding: 10px 20px; 
+}
+
+.sidebar-list li a { 
+    width: 100%;
+    display: block; 
+    text-decoration: none;
+    color: #f6f6f6;
+    font-size: 1.1em;
+    font-weight: 500;
+}
+
+.sidebar-list a:hover {
+    color: rgb(247, 4, 4);
+}
+
+.close-button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 2em;
+    color: white;
+    padding: 10px 20px;
+    align-self: flex-end;
+}
+
+@media (max-width: 800px) {
+    .main-nav { display: none; }
+    .menu-toggle { display: block; }
+    header { padding: 5px 20px; }
+    .footer-content { flex-direction: column; gap: 20px; }
+}
+
+@media (min-width: 801px) {
+    .main-nav { display: flex; }
+    .menu-toggle { display: none; }
+    .menu_sidebar { display: none; }
+}
+
+.book-now-btn {
+    background-color: #A0522D;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-left: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.book-now-btn:hover {
+    background-color: #e1501b; 
+    transform: scale(1.1);
+}
+
+/* =========================================
+   4. CONTACT PAGE STYLES
+   ========================================= */
+.contact-section {
+    padding: 60px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-section h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3em;
+    text-align: center;
+    color: var(--color-primary);
+    margin-bottom: 10px;
+}
+
+.contact-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 40px;
+    font-size: 1.1em;
+}
+
+/* Grid Layout for Desktop */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 50px;
+    background: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.contact-details-map {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.contact-info h2, .map-container h2, .contact-form-box h2 {
+    font-size: 1.8em;
+    color: var(--color-accent);
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.info-item .icon {
+    font-size: 1.5em;
+    color: var(--color-accent);
+    margin-right: 15px;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 300px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Form Styling */
+.contact-form-box {
+    padding: 20px;
+    background: #fcfcfc;
+    border-radius: 8px;
+    border: 1px solid #f0f0f0;
+}
+
+.contact-form-box label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #444;
+}
+
+.contact-form-box input[type="text"], 
+.contact-form-box input[type="email"], 
+.contact-form-box textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.contact-form-box input:focus, 
+.contact-form-box textarea:focus {
+    border-color: var(--color-accent);
+    outline: none;
+}
+
+.contact-form-box textarea {
+    resize: vertical;
+}
+
+.submit-contact-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--color-button);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: background-color 0.3s;
+}
+
+.submit-contact-btn:hover {
+    background-color: #5c74c2;
+}
+
+.submit-contact-btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* Status Messages */
+.status-msg {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 0.95em;
+}
+
+.status-msg.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.status-msg.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* =========================================
+   5. FOOTER
+   ========================================= */
+footer {
+    background-color: #1a1a1a;
+    color: #ddd;
+    padding: 50px 5%;
+    font-size: 0.9em;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #333;
+}
+
+.footer-content h4 {
+    color: white;
+    margin-bottom: 15px;
+    font-family: 'Roboto', sans-serif;
+    text-transform: uppercase;
+}
+
+.footer-content p, .footer-content ul {
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links a {
+    color: #ddd;
+    display: block;
+    padding: 3px 0;
+}
+
+.copyright {
+    text-align: center;
+    padding-top: 20px;
+    color: #888;
+}
+
+@media (max-width: 900px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 20px;
+    }
+    .contact-section h1 {
+        font-size: 2.5em;
+    }
+}
