@@ -1,7 +1,7 @@
 import React, { useState, useContext } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ShopContext } from '../../context/ShopContext';
-import './services.css';
+import './Services.css';
 
 const SERVICES_DATA = [
   { id: 1, name: "Hair Cut D/M - Shenya", price: 4000, img: "artist1.jpg" },
